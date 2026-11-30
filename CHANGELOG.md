@@ -1,3 +1,11 @@
+## v1.4.48 - 2026-11-30
+
+<details>
+<summary>🔄 Updated (1 mods)</summary>
+
+- [DirtyGames-REPOGambling](https://thunderstore.io/c/repo/p/DirtyGames/REPOGambling/) (1.8.0 → 1.8.1)
+</details>
+
 ## v1.4.47 - 2026-11-22
 
 <details>
