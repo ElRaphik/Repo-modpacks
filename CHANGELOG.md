@@ -1,3 +1,11 @@
+## v1.4.51 - 2026-12-23
+
+<details>
+<summary>🔄 Updated (1 mods)</summary>
+
+- [Zehs-REPOLib](https://thunderstore.io/c/repo/p/Zehs/REPOLib/) (4.5.2 → 4.5.3)
+</details>
+
 ## v1.4.50 - 2026-12-15
 
 <details>
